@@ -1,0 +1,18 @@
+{
+    "level": 1,
+    "composite_score": 68,
+    "composite_percent": 1,
+    "composite_rating": "probable",
+    "behaviour_score": 4,
+    "behaviour_percent": 2,
+    "sinter_score": 5,
+    "sinter_percent": 3,
+    "scomms_score": 4,
+    "scomms_percent": 2,
+    "emot_score": 12,
+    "emot_percent": 75,
+    "cog_score": 8,
+    "cog_percent": 25,
+    "mal_score": 5,
+    "mal_percent": 3
+}

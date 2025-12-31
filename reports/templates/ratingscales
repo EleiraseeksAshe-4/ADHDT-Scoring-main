@@ -1,0 +1,57 @@
+ratingscales = {
+    'gars': {
+        'composite_score': 74,
+        'composite_percent': 23,
+        'composite_rating': "Very Likely",
+        'behaviour_percent': 12,
+        'behaviour_score': 15,
+        'sinter_percent': 23,
+        'sinter_score': 8,
+        'scomms_percent': 14,
+        'scomms_score': 12,
+        'emot_percent': 98,
+        'emot_score': 110,
+        'cog_percent': 43,
+        'cog_score': 18,
+        'mal_percent': 29,
+        'mal_score': 32
+    },
+    'vabs': {
+        'overall_std': 74,
+        'overall_rating': "Moderately Low",
+        'comms_std': 76,
+        'comms_rating': "Moderately Low",
+        'daily_std': 80,
+        'daily_rating': "Moderately Low",
+        'socialization_std': 81,
+        'socialization_rating': "Moderately Low"
+    },
+    'cars2': {
+        'score': 42,
+        'tscore': 55,
+        'percent': 69,
+        'percent_ordinal': "th",
+        'level': 3
+    },
+    'adhdt2': {
+        'index_score': 86,
+        'index_percent': 44,
+        'rating': "Likely",
+        'inattention_score': 8,
+        'inattention_percent': 23,
+        'hyper_score': 16,
+        'hyper_percent': 42
+    },
+    'cefi': {
+        'fullscale': 78,
+        'attention': 86,
+        'emotionalregulation': 69,
+        'flexibility': 80,
+        'inhibitorycontrol': 77,
+        'initiation': 74,
+        'organization': 89,
+        'planning': 81,
+        'selfmonitoring': 77,
+        'workingmemory': 86
+    }
+}
